@@ -1,0 +1,4 @@
+
+league client = 1024x567
+league game = 
+minmap scale = 100%

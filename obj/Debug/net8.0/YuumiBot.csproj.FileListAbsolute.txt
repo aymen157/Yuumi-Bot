@@ -1,0 +1,5 @@
+F:\dev\______projects\C#\YuumiBot\obj\Debug\net8.0\YuumiBot.csproj.AssemblyReference.cache
+F:\dev\______projects\C#\YuumiBot\obj\Debug\net8.0\YuumiBot.GeneratedMSBuildEditorConfig.editorconfig
+F:\dev\______projects\C#\YuumiBot\obj\Debug\net8.0\YuumiBot.AssemblyInfoInputs.cache
+F:\dev\______projects\C#\YuumiBot\obj\Debug\net8.0\YuumiBot.AssemblyInfo.cs
+F:\dev\______projects\C#\YuumiBot\obj\Debug\net8.0\YuumiBot.csproj.CoreCompileInputs.cache
